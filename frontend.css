@@ -1,0 +1,148 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+
+/* div1 style
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img1{
+  height: 400px;
+  z-index: 5;
+}
+.img2{
+  height: 500px;
+  z-index: 20;
+}
+.img3{
+  height: 400px;
+  z-index: 5;
+}
+.hero{
+    text-align: center;
+    margin-top: 20px;
+}
+body{
+  background-color: antiquewhite;
+}
+#phone1{
+  background-color: white;
+  height: 200px;
+  width: 220px;
+  text-align: center;
+}
+.items{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 7px;
+}
+.phone1{
+  height: auto;
+  width: 100px;
+  padding: 10px;
+  background-position: center;
+  object-fit: cover;
+}
+#button1{
+  border: none;
+  background-color: blue;
+  color: white;
+  height: 30px;
+  width: 80px;
+  border-radius: 9px;
+}
+   */
+
+
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: antiquewhite;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.img1, .img3 {
+    height: 400px;
+    z-index: 5;
+}
+
+.img2 {
+    height: 500px;
+    z-index: 20;
+}
+
+.hero {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.items {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 20px;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+.phone-item {
+    background-color: white;
+    height: 300px;
+    width: 220px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding: 10px;
+    transition: transform 0.2s ease;
+}
+
+.phone-item:hover {
+    transform: scale(1.05);
+}
+
+.phone-img {
+    width: 100px;
+    height: auto;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #333;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.shop-button {
+    border: none;
+    background-color: blue;
+    color: white;
+    height: 30px;
+    width: 90px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.shop-button:hover {
+    background-color: darkblue;
+}
